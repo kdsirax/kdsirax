@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:f97316&height=200&section=header&text=Khushal%20Sirvi&fontSize=60&fontColor=ffffff&animation=fadeIn" alt="Khushal Sirvi" width="100%" />
 
 <!-- Typing text: separate the lines with ; -->
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=F97316&center=true&vCenter=true&width=650&height=50&lines=Backend-focused+full-stack+developer;I+build+RAG+pipelines+and+real-time+systems;LeetCode+Knight,+700%2B+problems+solved" alt="Backend-focused full-stack developer. I build RAG pipelines and real-time systems. LeetCode Knight, 700+ problems solved." />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=F97316&center=true&vCenter=true&width=650&height=50&lines=Backend-focused+full-stack+developer;LeetCode+Knight,+700%2B+problems+solved" alt="Backend-focused full-stack developer.. LeetCode Knight, 700+ problems solved." />
 
 <a href="https://khushalsirvi.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge" alt="Portfolio website" /></a>
 <a href="https://codolio.com/profile/khushal_sirvi"><img src="https://img.shields.io/badge/Codolio-F97316?style=for-the-badge" alt="Codolio" /></a>
@@ -14,10 +14,9 @@
 
 ## About me
 
-- 🎓 B.E. in Information Technology at IIIT Una, 2024 to 2028
+- 🎓 B.Tech. in Information Technology at IIIT Una, 2024 to 2028
 - 💼 Former Software Development Intern at Huemanx, working on RAG and Kafka pipelines
 - ⚙️ I like backend work: APIs, microservices, caching and real-time data
-- 🏆 Finalist at Hacksagon 2026, ABV-IIITM Gwalior
 - 🌱 Secretary of Ecova, the environmental club at IIIT Una
 
 ## My coding profile

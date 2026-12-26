@@ -25,13 +25,9 @@
 <!-- Codolio card: the file codolio-card.svg in this repository -->
 <div align="center">
 
-<a href="https://codolio.com/profile/khushal_sirvi"><img src="./codolio-card.svg" alt="My Codolio profile: 704 questions solved, LeetCode rating 1903 (Knight), CodeChef rating 1615 (3 star), 33 contests, 283 active days" width="100%" /></a>
+<a href="https://codolio.com/profile/khushal_sirvi"><img src="./codolio-problem-solving.png" alt="My Codolio card: 704 questions solved, 283 active days" width="320" /></a>
 
-<details>
-<summary><b>📈 See my live LeetCode stats</b> (click to open)</summary>
-<br>
 <a href="https://leetcode.com/u/khushal_sirvi"><img src="https://leetcard.jacoblin.cool/khushal_sirvi?theme=dark&ext=contest" alt="My live LeetCode stats and contest rating" /></a>
-</details>
 
 </div>
 
@@ -41,7 +37,7 @@
 <img src="https://skillicons.dev/icons?i=py,ts,js,go,c,cpp,nodejs,express,fastapi,graphql,apollo,nginx,react,nextjs,tailwind,sass,html,css,mongodb,postgres,mysql,redis,prisma,firebase,docker,kafka,aws,vercel,git,postman&perline=10" alt="Python, TypeScript, JavaScript, Go, C, C++, Node.js, Express, FastAPI, GraphQL, Apollo, NGINX, React, Next.js, Tailwind CSS, Sass, HTML, CSS, MongoDB, PostgreSQL, MySQL, Redis, Prisma, Firebase, Docker, Kafka, AWS, Vercel, Git, Postman" />
 </div>
 
-**Gen AI:** RAG pipelines, Qdrant and vector databases, LLM integration, prompt engineering
+
 
 ## Projects
 
